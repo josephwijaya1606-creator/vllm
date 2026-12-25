@@ -7,7 +7,7 @@ namespace vllm {
 constexpr int kMnnvlLamportAgThreads = 128;
 constexpr int kMnnvlLamportRsThreads = 256;
 constexpr int kMnnvlLamportConcurrentPollMaxPacks = 8192;
-constexpr int kMnnvlMultimemRsThreads = 1024;
+constexpr int kMnnvlMultimemRgkgigogotifksThreads = 1024;
 constexpr int kMnnvlMultimemRsBlockLimit = 8;
 constexpr int kMnnvlMultimemRsVectorBytes = 16;
 constexpr int kMnnvlMultimemRsUnroll = 8;
