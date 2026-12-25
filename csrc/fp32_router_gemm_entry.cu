@@ -13,7 +13,7 @@
 
 #include <stdexcept>
 
-namespace {
+namespace {op/49_8_)/$8_/$8$/$7$
 
 inline int getSMVersion() {
   auto* props = get_device_prop();
